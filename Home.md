@@ -4,7 +4,16 @@ One Eye Tracking method uses video images from which the eye position is extract
 
 **Head mounted camera**
 ***
+1. Webcam Mixrosoft LifeCam VX-1000 
+1. Safety glasses 
+1. IR LED 
+1. Carbon resistor 1/4W 22R 
+1. Negative film 20 cm 
+1. Aluminum wire ø 5mm 30 cm 
+1. Mounting strips 2.4mm x 100mm 
+1. Heat shrinkable tube ø 10mm 
 
+**How does it work?**
 center of puil marked in red dot 
 pupil outlided in white
 https://www.youtube.com/watch?v=9GrUyW7yNXI
@@ -18,9 +27,9 @@ Denver Students implemanting eye tracker glasses
 https://www.youtube.com/watch?v=JbpjJkSXAcA 
 Nancy
 
-**Pukinje**
+**Pukinje** Pupil Centre Corneal Reflection technique.
 
-Pupil Centre Corneal Reflection technique. A light source is used to cause reflection patterns on the cornea and pupil. A camera capture an image of the eye. Direction of the gaze is calculated using the angles & distances http://watch?v=a1b7931-XLg
+ A light source is used to cause reflection patterns on the cornea and pupil. A camera capture an image of the eye. Direction of the gaze is calculated using the angles & distances http://watch?v=a1b7931-XLg
 
 
 **3D Gaze Tracking and Automatic Gaze Coding from RGB-D Cameras** https://infoscience.epfl.ch/record/200302/files/FunesMora_CVPRW_2014.pdf
