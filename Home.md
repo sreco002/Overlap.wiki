@@ -13,6 +13,7 @@ One Eye Tracking method uses video images from which the eye position is extract
 1. Aluminum wire ø 5mm 30 cm 
 1. Mounting strips 2.4mm x 100mm 
 1. Heat shrinkable tube ø 10mm 
+https://www.techwalla.com/articles/how-to-get-microsoft-lifecam-cinema-to-work-on-a-mac
 other reference 
 Jason  S.Babcock  and  Jeff  B.  Pelz.  
 Building  a  lightweight  eyetracking  headgear.  Eye Tracking Research & Application, Texas, 2004. 
