@@ -10,6 +10,7 @@ by Computerphil
 https://www.youtube.com/watch?v=GazC3A4OQTE
 
 **GPU-based Visualization Library**
+
 https://stardustjs.github.io/
 rendering information visualizations with GPU (WebGL). easy-to-use and familiar API for defining marks and binding data to them. can render 10 000 of markers and animate them in real time without the hassle of managing WebGL shaders and buffers. 
 
