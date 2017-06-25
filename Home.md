@@ -2,6 +2,8 @@
 
 One Eye Tracking method uses video images from which the eye position is extracted. Other methods use search coils or are based on the electrooculogram.
 
+***
+
 **Head mounted camera**
 ***
 [How to build DIY ](http://rmantiuk.strony.wi.ps.pl/projects/diy/data/How_to_build_DIY.pdf)
@@ -35,7 +37,11 @@ Denver Students implemanting eye tracker glasses
 https://www.youtube.com/watch?v=JbpjJkSXAcA 
 Nancy
 
+***
+
 **Pukinje** Pupil Centre Corneal Reflection technique.
+
+***
 
  A light source is used to cause reflection patterns on the cornea and pupil. A camera capture an image of the eye. Direction of the gaze is calculated using the angles & distances 
 https://www.researchgate.net/figure/222135492_fig3_Fig-5-Pupil-corneal-reflection-technique
@@ -50,6 +56,10 @@ http://opticalengineering.spiedigitallibrary.org/article.aspx?articleid=2427701
 Illustration of the algorithm to track the eye’s pupil and corneal
 reflection spot. http://gazeinteraction.blogspot.co.uk/2011/02/
 
+A self-calibrating, camera-based eye tracker for the recording of rodent eye movements" However, video eye trackers typically require a calibration procedure in which the subject must look at a series of points at known gaze angles...." "http://journal.frontiersin.org/article/10.3389/fnins.2010.00193/full
+
+
+***
 
 **COmmercial products** TObii
 https://www.tobiipro.com/learn-and-support/learn/eye-tracking-essentials/how-do-tobii-eye-trackers-work/
