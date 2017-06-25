@@ -3,11 +3,20 @@
 One Eye Tracking method uses video images from which the eye position is extracted. Other methods use search coils or are based on the electrooculogram.
 
 **Head mounted camera**
+***
+
 center of puil marked in red dot 
 pupil outlided in white
 https://www.youtube.com/watch?v=9GrUyW7yNXI
 vision field reflected in IR
 code : https://github.com/xef6/eyetracker
+
+Students test DIY eye tracker
+https://www.youtube.com/watch?v=nOg1RHQSRzs 
+Denver Students implemanting eye tracker glasses
+
+https://www.youtube.com/watch?v=JbpjJkSXAcA 
+Nancy
 
 **Pukinje**
 
