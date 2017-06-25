@@ -13,7 +13,10 @@ One Eye Tracking method uses video images from which the eye position is extract
 1. Aluminum wire ø 5mm 30 cm 
 1. Mounting strips 2.4mm x 100mm 
 1. Heat shrinkable tube ø 10mm 
-
+other reference 
+Jason  S.Babcock  and  Jeff  B.  Pelz.  
+Building  a  lightweight  eyetracking  headgear.  Eye Tracking Research & Application, Texas, 2004. 
+https://www.researchgate.net/publication/220811037_Building_a_lightweight_eyetracking_headgear
 **How does it work?**
 center of puil marked in red dot 
 pupil outlided in white
