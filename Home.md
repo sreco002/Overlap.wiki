@@ -47,6 +47,10 @@ investigations for the dvpt of 3D gaze sensing solutions from consumer RGB-D sen
 Robust remote gaze estimation method based on multiple geometric transforms
 http://opticalengineering.spiedigitallibrary.org/article.aspx?articleid=2427701
 
+Illustration of the algorithm to track the eye’s pupil and corneal
+reflection spot. http://gazeinteraction.blogspot.co.uk/2011/02/
+
+
 **COmmercial products** TObii
 https://www.tobiipro.com/learn-and-support/learn/eye-tracking-essentials/how-do-tobii-eye-trackers-work/
 
