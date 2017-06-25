@@ -44,6 +44,9 @@ https://latin.ime.usp.br/media/papers/pdf/EyeGazeTrackingTechniquesForInteractiv
 **3D Gaze Tracking and Automatic Gaze Coding from RGB-D Cameras** https://infoscience.epfl.ch/record/200302/files/FunesMora_CVPRW_2014.pdf
 investigations for the dvpt of 3D gaze sensing solutions from consumer RGB-D sensors, and their use for the inference of visual attention in natural dyadic interactions 
 
+Robust remote gaze estimation method based on multiple geometric transforms
+http://opticalengineering.spiedigitallibrary.org/article.aspx?articleid=2427701
+
 **COmmercial products** TObii
 https://www.tobiipro.com/learn-and-support/learn/eye-tracking-essentials/how-do-tobii-eye-trackers-work/
 
