@@ -4,6 +4,7 @@ One Eye Tracking method uses video images from which the eye position is extract
 
 **Head mounted camera**
 ***
+[How to build DIY ](http://rmantiuk.strony.wi.ps.pl/projects/diy/data/How_to_build_DIY.pdf)
 1. Webcam Mixrosoft LifeCam VX-1000 
 1. Safety glasses 
 1. IR LED 
