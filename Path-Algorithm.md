@@ -9,4 +9,6 @@ https://www.youtube.com/watch?v=BAejnwN4Ccw
 by Computerphil
 https://www.youtube.com/watch?v=GazC3A4OQTE
 
+rendering information visualizations with GPU (WebGL). easy-to-use and familiar API for defining marks and binding data to them. can render 10 000 of markers and animate them in real time without the hassle of managing WebGL shaders and buffers. 
+
 https://stardustjs.github.io/
