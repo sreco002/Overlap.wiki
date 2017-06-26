@@ -73,3 +73,14 @@ https://www.tobiipro.com/learn-and-support/learn/eye-tracking-essentials/how-do-
 
 **Makeymakey+Glass Google** http://www.wearscript.com/en/latest/eyetracking.html 
 code : https://github.com/wearscript/wearscript-docs/blob/master/eyetracking.rst
+
+***
+***
+
+**Issues**
+***
+https://www.newscientist.com/article/dn22112-gaze-tracking-illusion-lets-you-draw-with-your-eyes/
+You might think you control your eyes, but really they are constantly making jerky motions known as saccades that allow us to take in the surroundings. Moving your eyes in a smooth, sweeping motion is hard unless you are tracking a moving object, meaning eye-writing systems tend to involve focusing on one of a static list of letters then blinking to select it.
+
+Now neuroscientist Jean Lorenceau at the Pierre-and-Marie-Curie University in Paris, France, has found a way to fool your eyes into making smooth movement by using an optical illusion called “reverse phi motion” – first discovered in the 1970s – to create a virtual target.
+Lorenceau’s system uses a display covered in dots that flick from all-white to all-black. The **reverse phi illusion** means that moving your eye in any direction while looking at the screen makes it appear as if an on-screen dot is moving in that same direction. A gaze-tracking camera follows the right eye’s movements to control a cursor on the screen. After practicing for around 30 minutes on three separate days it is possible to trace your gaze in the shape of numbers, letters or even whole words and drawings. “It’s like surfing, you move your eyes to get on the wave and once you’re on you just slide with it,” he says. “Then you learn to turn right, turn left and make figures.”
