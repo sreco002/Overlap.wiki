@@ -80,6 +80,9 @@ code : https://github.com/wearscript/wearscript-docs/blob/master/eyetracking.rst
 **Issues**
 ***
 https://www.newscientist.com/article/dn22112-gaze-tracking-illusion-lets-you-draw-with-your-eyes/
+
+http://videotheque.cnrs.fr/doc=3777 
+
 You might think you control your eyes, but really they are constantly making jerky motions known as saccades that allow us to take in the surroundings. Moving your eyes in a smooth, sweeping motion is hard unless you are tracking a moving object, meaning eye-writing systems tend to involve focusing on one of a static list of letters then blinking to select it.
 
 Now neuroscientist Jean Lorenceau at the Pierre-and-Marie-Curie University in Paris, France, has found a way to fool your eyes into making smooth movement by using an optical illusion called “reverse phi motion” – first discovered in the 1970s – to create a virtual target.
