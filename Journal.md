@@ -24,6 +24,7 @@ HOW TO FORCE THE WATCHER 's EYE TO MAKE BIG MOVEMENT?
 
 * -> make eye tracker glasses
 * -> check the feed back from the tracker
+* -> check the relation between distance ( watcher/performer) and efficiency of the tracking( noticeable difference between feedbacks)
 * -> create a 3D staging mock up
 * -> use camera and AEIO to have data from the face of the "watcher"
 * -> combine feed back from the tracker and from FaceOSc on the watcher to draw on the face of the viewer
