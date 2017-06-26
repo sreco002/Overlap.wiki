@@ -3,8 +3,14 @@
 
 
 **TECHNOLOGY** : it is difficult to actually write or draw with the eye, because the eye is not doing smooth movements.
-the installation needs only to check where the watcher is looking, not too much precision needed
-probably helpful ( https://www.newscientist.com/article/dn22112-gaze-tracking-illusion-lets-you-draw-with-your-eyes/), if the scenario is making the watcher follow something, we can say it will be someone : the "performer"
+the installation needs to **check only where the watcher is looking,** and not what , avoid need for too much precision
+we can say it will be someone : the "performer"
+( https://www.newscientist.com/article/dn22112-gaze-tracking-illusion-lets-you-draw-with-your-eyes/), 
+
+Help from the scenario : to make the watcher follow something,
+the wider the movement , the best it is 
+
+HOW TO FORCE THE WATCHER 's EYE TO MAKE BIG MOVEMENT?
 
 **STRATEGY**
 
