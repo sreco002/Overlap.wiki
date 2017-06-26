@@ -6,7 +6,7 @@ https://uk.pinterest.com/pin/774408098396475619/
 
 **PLAN**
 
-* -> make eye tracker glasses
-* -> check the feed back from the tracker
-* -> link projector to eye tracker feed back
-* -> create a 3D staging mock up
+1. make eye tracker glasses
+1. check the feed back from the tracker
+1. link projector to eye tracker feed back
+1. create a 3D staging mock up
