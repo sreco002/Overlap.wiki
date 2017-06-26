@@ -1,6 +1,6 @@
 **26th june**
 ***
-
+see MINIMUM SCENARIO
 
 **TECHNOLOGY** : it is difficult to actually write or draw with the eye, because the eye is not doing smooth movements.
 the installation needs to **check only where the watcher is looking,** and not what , avoid need for too much precision
