@@ -1,10 +1,14 @@
-** 26 JUNE
+
+
+26 JUNE
+***
 * Watcher is the one with eye tracking system 
 * Display what the watcher is looking at
 https://uk.pinterest.com/pin/774408098396475619/
 
 
 **PLAN**
+**SHOW ME WHAT YOU ARE LOOKING AT**
 
 1. make eye tracker glasses
 1. check the feed back from the tracker
