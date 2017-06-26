@@ -5,6 +5,7 @@
 * Watcher is the one with eye tracking system 
 * Display what the watcher is looking at
 https://uk.pinterest.com/pin/774408098396475619/
+* watcher is revealing the performer
 
 
 **PLAN**
