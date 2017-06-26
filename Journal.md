@@ -1,0 +1,40 @@
+**26th june**
+***
+
+
+**TECHNOLOGY** : it is difficult to actually write or draw with the eye, because the eye is not doing smooth movements.
+the installation needs only to check where the watcher is looking, not too much precision needed
+probably helpful ( https://www.newscientist.com/article/dn22112-gaze-tracking-illusion-lets-you-draw-with-your-eyes/), if the scenario is making the watcher follow something, we can say it will be someone : the "performer"
+
+**STRATEGY**
+
+* Watcher is the one with eye tracking system 
+* Performer is followed by the eye of the watcher
+* the different gazes will be taken as references for "drawing" on the performer
+* Performer will move his/ her face only like in AEIO
+* Drawings are planned in large scale , the Performer will catch the drawings projected. The Performer will be in front of a screen/ wall where the remaining drawings will be projected
+
+**PLAN**
+
+* -> make eye tracker glasses
+* -> check the feed back from the tracker
+* -> create a 3D staging mock up
+* -> use camera and AEIO to have data from the face of the "watcher"
+* -> combine feed back from the tracker and from FaceOSc on the watcher to draw on the face of the viewer
+
+
+**23th june**
+***
+
+
+make an installation 
+one person is equipped with eye tracker glasses
+looking at someone
+trying to DRAW ON the person you are looking at 
+manage distance to help drawing not accurately but aesthetically pleasant
+maybe having an automate between them which will be activated if they look at each other
+
+plan 
+-> make eye tracker glasses
+-> check the feed back from the tracker
+-> create an animation with the information from the feed back
