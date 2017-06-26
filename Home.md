@@ -18,6 +18,8 @@ One Eye Tracking method uses video images from which the eye position is extract
 
 https://www.techwalla.com/articles/how-to-get-microsoft-lifecam-cinema-to-work-on-a-mac
 
+http://multicom.imag.fr/multicom.imag.fr/spipbf13.html?article64
+
 other reference 
 Jason  S.Babcock  and  Jeff  B.  Pelz.  
 Building  a  lightweight  eyetracking  headgear.  Eye Tracking Research & Application, Texas, 2004. 
