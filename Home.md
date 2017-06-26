@@ -18,7 +18,14 @@ One Eye Tracking method uses video images from which the eye position is extract
 
 https://www.techwalla.com/articles/how-to-get-microsoft-lifecam-cinema-to-work-on-a-mac
 
+https://www.slideshare.net/kurkute1994/project-report-on-eye-tracking-interpretation-system//
+
+https://www.slideshare.net/kurkute1994/project-report-on-eye-tracking-interpretation-system?qid=48495583-1ae5-4994-bfe3-d4dd04483b9d&v=&b=&from_search=1//
+
 http://multicom.imag.fr/multicom.imag.fr/spipbf13.html?article64
+
+Les techniques d'enregistrement des mouvements des yeux //
+http://acces.ens-lyon.fr/acces/ressources/neurosciences/vision/comprendre/VisionMarseille/pages_techniques
 
 other reference 
 Jason  S.Babcock  and  Jeff  B.  Pelz.  
@@ -66,6 +73,10 @@ A self-calibrating, camera-based eye tracker for the recording of rodent eye mov
 * (D) A Sobel (edge finding) transform is applied to the image of the eye to find the boundaries of the pupil (gray ring) and CR (white ring). Note that the eye is shown at higher magnification in this panel (as compared to A–C). 
 * (E) The previously found rough center of the pupil (see C) is used as a seed point to project a set of “rays” (blue lines) toward the boundary of the pupil itself. The Sobel-filtered image is sampled along each ray and when it crosses a given threshold (proportional to its standard deviation along the ray), an intersection between the ray and the pupil boundary is found (intersections are shown as blue, filled circles). The same procedure is used to find a set of edge points along the CR boundary. 
 * (F) An ellipse is fitted to the boundary points of the pupil (blue circle) and CR (red circle) to obtain a precise estimate of their centers.
+
+***
+CODE
+***
 
 
 ***
