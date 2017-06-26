@@ -19,6 +19,7 @@ HOW TO FORCE THE WATCHER 's EYE TO MAKE BIG MOVEMENT?
 * the different gazes will be taken as references for "drawing" on the performer
 * Performer will move his/ her face only like in AEIO
 * Drawings are planned in large scale , the Performer will catch the drawings projected. The Performer will be in front of a screen/ wall where the remaining drawings will be projected
+* possibilty of displaying the different parts , the eye tracker is looking at ? on 5 different screens?
 
 **PLAN**
 
