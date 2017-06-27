@@ -16,6 +16,8 @@ One Eye Tracking method uses video images from which the eye position is extract
 1. Mounting strips 2.4mm x 100mm 
 1. Heat shrinkable tube ø 10mm 
 
+http://robotshelpingkids.yale.edu/sites/default/files/files/Kim%20et%20al%202014.pdf
+
 https://www.techwalla.com/articles/how-to-get-microsoft-lifecam-cinema-to-work-on-a-mac
 
 https://www.slideshare.net/kurkute1994/project-report-on-eye-tracking-interpretation-system//
