@@ -1,9 +1,12 @@
 
 **27th june**
 ***
+Safety glasses cut in shape
 Sogatel Camera IR filter replaced by negative film , checked Ok
-still to be done : add IR LED to the camera
-then test the data in OF
+next to be done : add IR LED in series  to the camera
+and mount the camera with LED on glasses with wire
+next next : test the transmission in OF
+
 
 
 **26th june**
