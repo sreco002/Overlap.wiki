@@ -1,3 +1,11 @@
+
+**27th june**
+***
+Sogatel Camera IR filter replaced by negative film , checked Ok
+still to be done : add IR LED to the camera
+then test the data in OF
+
+
 **26th june**
 ***
 see MINIMUM SCENARIO
