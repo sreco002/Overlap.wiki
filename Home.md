@@ -16,6 +16,10 @@ One Eye Tracking method uses video images from which the eye position is extract
 1. Mounting strips 2.4mm x 100mm 
 1. Heat shrinkable tube ø 10mm 
 
+video for hacking camera making it IR . Turn any Web Cam into an Infrared Night Vision web cam within 5 min - DIY LifeHack Project 
+
+https://www.youtube.com/watch?v=1oGN0tVLeiw 
+
 http://robotshelpingkids.yale.edu/sites/default/files/files/Kim%20et%20al%202014.pdf
 
 https://www.techwalla.com/articles/how-to-get-microsoft-lifecam-cinema-to-work-on-a-mac
