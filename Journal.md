@@ -5,10 +5,17 @@ thought about Eye gaze , tracking algorithm
 two people from a distance , I need to check I am looking in the direction of someone
 the camera will check the position of this person.
 the projector will draw visuals on this person (if projected on the face, needs to check the luminosity)
-
+Do I need areas of interest instead of precise locations?
 the longer the distance, the lower the accuracy has to be .
 the project does not need high accuracy. We need to check the gaze at the face of someone in front, in a straight line.
 -> calculate the distance and the angle of accuracy
+
+http://www.cl.cam.ac.uk/research/rainbow/projects/eyetab/
+ 
+* approach to build on the model-based “one-circle” algorithm presented in [Wang et al. 2003] which tracks gaze in RGB images
+* Gaze estimation from RGB images , Detected eye-pair Coarse eye-ROIs Refined eye-ROIs
+
+* The centre of a circular pattern is defined as the point where the most image gradient vectors intersect
 
 **27th june**
 ***
