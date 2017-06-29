@@ -1,3 +1,18 @@
+
+Simplified algorithm to get the iris location
+
+1. the ratio of iris width to eye width is about 0.42
+1. estimate the eye center, iris 
+1. calculate the region of interest ROI
+
+OR
+1. with the eye glasses camera
+1. the camera is always on one eye, no problem of detecting eye versus face
+1. calibration  by clicking on the center of the eye
+
+
+
+
 Real-Time Detection and Measurement of Eye Features from Color Images // ratio face width - iris location  
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4970150/
 
