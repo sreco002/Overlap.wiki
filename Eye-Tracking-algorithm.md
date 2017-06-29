@@ -3,7 +3,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4970150/
 
 The transform can be adapted to search only for dark or bright regions of symmetry: dark regions can be found by considering only the negatively affected pixels, while bright regions are found by considering only positively affected pixels when computing Or and Mr.
 
-As the iris region is darker than the surrounding area (the skin and sclera) only negatively-affected pixels are used to compute Or and Mr. The search radii are determined based on anthropomorphic constraints: **the eye width is approximately 1/5 [24] of the face width, and the ratio of iris width to eye width is about 0.42 in young adulthood and middle age and increases with age.**
+As the iris region is darker than the surrounding area (the skin and sclera) only negatively-affected pixels are used to compute Or and Mr. The search radii are determined based on anthropomorphic constraints: **the eye width is approximately 1/5 of the face width, and the ratio of iris width to eye width is about 0.42 in young adulthood and middle age and increases with age.**
 
 The centers of the irises are selected using geometrical and appearance constraints.
 
