@@ -9,6 +9,20 @@ OR
 1. with the eye glasses camera
 1. the camera is always on one eye, no problem of detecting eye versus face
 1. calibration  by clicking on the center of the eye
+1. get the information about the location of the iris , where do you look at?
+
+information given by another camera on position of the face
+
+combine face position and iris location to translate into visual
+face forward and iris 
+
+http://www.huffingtonpost.com/quora/how-do-our-brains-process_b_11303080.html
+Ratio of dark to light region of eye reveals direction of gaze. Bottom row: Location of facial features relative to head reveals head orientation. The visual system combines head orientation and eye orientation to calculate direction of gaze.
+
+
+
+
+
 
 
 
