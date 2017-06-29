@@ -7,7 +7,8 @@ the camera will check the position of this person.
 the projector will draw visuals on this person (if projected on the face, needs to check the luminosity)
 
 the longer the distance, the lower the accuracy has to be .
-the project does not need high accuracy. We need to point only at the face of someone in front
+the project does not need high accuracy. We need to check the gaze at the face of someone in front, in a straight line.
+-> calculate the distance and the angle of accuracy
 
 **27th june**
 ***
