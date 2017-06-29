@@ -1,3 +1,13 @@
+**28th june**
+***
+thought about Eye gaze , tracking algorithm
+**accuracy ?**
+two people from a distance , I need to check I am looking in the direction of someone
+the camera will check the position of this person.
+the projector will draw visuals on this person (if projected on the face, needs to check the luminosity)
+
+the longer the distance, the lower the accuracy has to be .
+the project does not need high accuracy. We need to point only at the face of someone in front
 
 **27th june**
 ***
