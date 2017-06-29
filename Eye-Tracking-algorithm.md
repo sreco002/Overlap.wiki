@@ -1,6 +1,16 @@
 Real-Time Detection and Measurement of Eye Features from Color Images // ratio face width - iris location  
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4970150/
 
+The transform can be adapted to search only for dark or bright regions of symmetry: dark regions can be found by considering only the negatively affected pixels, while bright regions are found by considering only positively affected pixels when computing Or and Mr.
+
+As the iris region is darker than the surrounding area (the skin and sclera) only negatively-affected pixels are used to compute Or and Mr. The search radii are determined based on anthropomorphic constraints: **the eye width is approximately 1/5 [24] of the face width, and the ratio of iris width to eye width is about 0.42 in young adulthood and middle age and increases with age.**
+
+The centers of the irises are selected using geometrical and appearance constraints.
+
+The FRST image is scanned using a sliding window of 2 × rmin size, where rmin is the minimum radius for which the transform is computed, and the minimum intensity position from each window is retained. The minimum positions that are too close to each other (their distance is less than rmin) are merged together, and the filtered minima are considered as possible iris candidates.
+
+The iris centers are selected based on the circularity score from the symmetry transform image and geometrical conditions (the left iris center and right iris center must be positioned in the first and second half of the face width, respectively). Additionally, the confidence of the candidates that are positioned above the eyebrow area is penalized.
+
 EyeTab: Model-based gaze estimation on unmodified tablet computers  Erroll Wood1 Andreas Bulling2  
 http://www.cl.cam.ac.uk/research/rainbow/projects/eyetab/
 
