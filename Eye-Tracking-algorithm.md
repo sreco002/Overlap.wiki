@@ -1,4 +1,4 @@
-Real-Time Detection and Measurement of Eye Features from Color Images  
+Real-Time Detection and Measurement of Eye Features from Color Images // ratio face width - iris location  
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4970150/
 
 EyeTab: Model-based gaze estimation on unmodified tablet computers  Erroll Wood1 Andreas Bulling2  
