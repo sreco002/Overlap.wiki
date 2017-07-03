@@ -1,11 +1,18 @@
-### testApp.h inclusions
+### testApp.h 
+
 
 #include "ofMain.h"
+
 #include "trackingManager.h"	
+
 #include "calibrationManager.h"
+
 #include "buttonTrigger.h"
+
 #include "typingScene.h"
+
 #include "pongScene.h"
+
 #include "eyePlotterTestApp.h"
 
 
