@@ -65,8 +65,9 @@ void testApp::setup(){
 	
 //	ofSetVerticalSync(true);  
 	
-	mode = MODE_TRACKING;
-	TM.setup();
+	we are in tracking Mode
+	Setup the Tracking Manager
+
 
 
 	CM.setup();
