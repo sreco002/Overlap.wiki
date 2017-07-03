@@ -1,3 +1,20 @@
+** 3rd july
+tip about the eyewriter project of Zach Lieberman
+very old code , still very helpful to have it to reverse engineering 
+will try to use it to use it create a pseudo code and code it 
+not quite sure about the addons ....
+everything to old
+will use the pseudo code and rewrite it
+
+
+
+** 1/2nd july
+managed to build a IR webcam , with Sogatel webcam
+the wire for the USB link are to tiny and too fragile
+ok for testing but not probably for the finished product
+put the webcam on a frame 
+liked the look of it half robotic
+
 **28th june**
 ***
 thought about Eye gaze , tracking algorithm
