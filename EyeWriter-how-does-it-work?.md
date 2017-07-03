@@ -85,13 +85,11 @@ void testApp::update(){
 	
 	update the tracking manager (and internally, its input manager) TM
 	update the calibration manager CM
-	if we are in auto mode CM .bAutomatic and CM.bAmInAutodrive and CM.bInAutoRecording
-		if we have an Eye on this Frame 
-                record some points 
-
-		if (TM.bGotAnEyeThisFrame()){	
-			ofPoint trackedEye = TM.getEyePoint();
-			CM.fitter.registerCalibrationInput(trackedEye.x,trackedEye.y);
+	check with the Calibration Manager if we are in auto mode , if yes
+        CM .bAutomatic and CM.bAmInAutodrive and CM.bInAutoRecording
+		check with the Tracking Manager if we have an Eye on this Frame , if yes
+                record some points with the Tracking Manager,  TM.getEyePoint();
+			CM.fitter.registerCalibrationInput(trackedEye.x,trackedEye.y); function from pointFitter
 			CM.inputEnergy = 1;
 		}
 	}
