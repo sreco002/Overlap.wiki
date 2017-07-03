@@ -62,31 +62,23 @@ void testApp::setup(){
 
 	
 	//---- setup standard application settings
-	
-//	ofSetVerticalSync(true);  
+TestApp SETUP 
 	
 	we are in tracking Mode
-	Setup the Tracking Manager
-
-
-
-	CM.setup();
-	typeScene.setup();
-	eyeSmoothed.set(0,0,0);
+	Setup the Tracking Manager TM
+	Set up the Calibration Manager CM
+	Set up the Type of Scene , if reading letters, show alphabet
+	ofPoint eyeSmoothed is set at (0,0,0);
+	Set up  the eyePlotterTestApp eyeApp
+	Set up a pong scene ponger , ball randomly jumping to be followed
+	Set up buttonTrigger BT to display catch me on the screen
+        initialize float timeSince to 0;
+	initialize boolean bMouseSimulation  to false;
+	initialize boolean bMouseEyeInputSimulation to false;
 	
-	eyeApp.setup();
-	
-	ponger.setup();
-
-	
-	
-	BT.setup("catch me!", 50,50,180,180);
-	
-	timeSince = 0;
-	bMouseSimulation = false;
-	bMouseEyeInputSimulation = false;
-	
-}
+TestApp UPDATE 
+	Background is ((30,30,30);
+        Update Tracking Manager TM
 
 
 //---------------------------------------------------------
