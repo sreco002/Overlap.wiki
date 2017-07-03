@@ -1,13 +1,13 @@
 ### testApp.h 
 
 
-#include "ofMain.h"
-#include "trackingManager.h"	
-#include "calibrationManager.h"
-#include "buttonTrigger.h"
-#include "typingScene.h"
-#include "pongScene.h"
-#include "eyePlotterTestApp.h"
+* #include "ofMain.h"
+* #include "trackingManager.h"	
+* #include "calibrationManager.h"
+* #include "buttonTrigger.h"
+* #include "typingScene.h"
+* #include "pongScene.h"
+* #include "eyePlotterTestApp.h"
 
 
 enum{
@@ -22,7 +22,7 @@ enum{
 
 
 /--------------------------------------------------------------
-testApp::testApp(){
+### testApp::testApp(){
 
 }                                                  
 
@@ -58,7 +58,7 @@ void testApp::setup(){
 ***
 
 //--------------------------------------------------------------
-### void testApp::update(){
+void testApp::update(){
 
 //	ofBackground(70,70,70);
 	ofBackground(72,72,72);
