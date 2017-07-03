@@ -1,4 +1,4 @@
-//### testApp.h inclusions
+### testApp.h inclusions
 
 #include "ofMain.h"
 #include "trackingManager.h"	
