@@ -16,6 +16,35 @@ enum{
 	
 	MODE_TRACKING,	MODE_CALIBRATING,	MODE_TEST, MODE_DRAW,  MODE_TYPING, MODE_PONG
 
+
+//----- scenes
+
+		trackingManager			TM;
+		calibrationManager		CM;
+	
+		buttonTrigger			BT;
+		eyePlotterTestApp	    eyeApp;
+		typingScene		 typeScene;
+		pongScene		 ponger;
+
+	
+	
+		ofPoint eyeSmoothed;
+		ofPoint screenPoint;
+		float waitFpsTime;
+		float timeSince;
+	
+		int mode; 
+	
+		bool bMouseSimulation;
+		bool bMouseEyeInputSimulation;
+	
+		//------ drawing
+		void drawHelp();
+	
+		static const float rotSmooth = .9;
+
+	
 };
 
 
@@ -57,12 +86,9 @@ void testApp::setup(){
 }
 
 
-***
-
-//--------------------------------------------------------------
+//---------------------------------------------------------
 void testApp::update(){
 
-//	ofBackground(70,70,70);
 	ofBackground(72,72,72);
 	
 	// update the tracking manager (and internally, its input manager)
