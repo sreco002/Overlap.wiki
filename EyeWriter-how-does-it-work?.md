@@ -42,7 +42,7 @@ enum{
 		//------ drawing
 		void drawHelp();
 	
-		static const float rotSmooth = .9;
+		static const float rotSmooth = .9;//?????
 
 	
 };
@@ -67,6 +67,8 @@ void testApp::setup(){
 	
 	mode = MODE_TRACKING;
 	TM.setup();
+
+
 	CM.setup();
 	typeScene.setup();
 	eyeSmoothed.set(0,0,0);
