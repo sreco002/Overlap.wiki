@@ -76,9 +76,6 @@ TestApp SETUP
 	initialize boolean bMouseSimulation  to false;
 	initialize boolean bMouseEyeInputSimulation to false;
 	
-TestApp UPDATE 
-	Background is ((30,30,30);
-        Update Tracking Manager TM
 
 
 //---------------------------------------------------------
@@ -86,15 +83,12 @@ void testApp::update(){
 
 	ofBackground(72,72,72);
 	
-	// update the tracking manager (and internally, its input manager)
-	TM.update();
-	
-	// update the calibration manager
-	CM.update();
-	
-	// record some points if we are in auto mode
-	if (CM.bAutomatic == true && CM.bAmInAutodrive == true && CM.bInAutoRecording){
-		
+	update the tracking manager (and internally, its input manager) TM
+	update the calibration manager CM
+	if we are in auto mode CM .bAutomatic and CM.bAmInAutodrive and CM.bInAutoRecording
+		if we have an Eye on this Frame 
+                record some points 
+
 		if (TM.bGotAnEyeThisFrame()){	
 			ofPoint trackedEye = TM.getEyePoint();
 			CM.fitter.registerCalibrationInput(trackedEye.x,trackedEye.y);
