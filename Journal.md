@@ -6,6 +6,7 @@ not quite sure about the addons ....
 everything to old
 will use the pseudo code and rewrite it
 
+hacking PSE3 webcam 
 
 
 ** 1/2nd july
