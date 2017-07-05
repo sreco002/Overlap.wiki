@@ -1,25 +1,27 @@
 
-Simplified algorithm to get the iris location
+### Simplified algorithm to get the iris location
 
-1. the ratio of iris width to eye width is about 0.42
-1. estimate the eye center, iris 
-1. calculate the region of interest ROI
+> 1. the ratio of iris width to eye width is about 0.42
+> 1. estimate the eye center, iris 
+> 1. calculate the region of interest ROI
 
-OR
-1. with the eye glasses camera
-1. the camera is always on one eye, no problem of detecting eye versus face
-1. calibration  by clicking on the center of the eye
-1. get the information about the location of the iris , where do you look at?
-
-information given by another camera on position of the face
-
-combine face position and iris location to translate into visual
-face forward and iris 
+> OR
+> 1. with the eye glasses camera
+> 1. the camera is always on one eye, no problem of detecting eye versus face
+> 1. calibration  by clicking on the center of the eye
+> 1. get the information about the location of the iris , where do you look at?
+> information given by another camera on position of the face
+> combine face position and iris location to translate into visual
+> face forward and iris 
 
 http://www.huffingtonpost.com/quora/how-do-our-brains-process_b_11303080.html
 Ratio of dark to light region of eye reveals direction of gaze. Bottom row: Location of facial features relative to head reveals head orientation. The visual system combines head orientation and eye orientation to calculate direction of gaze.
 
-
+**Other code references**
+* eyewriter by Zach Lieberman, very old code and complex output
+* https://webgazer.cs.brown.edu/ developped in .js , more simple , worth looking to adapt
+* faceOSC by Kyle McDonal to check the tilt of the head
+* ofxDLib to track ROI with a cube 
 
 
 
