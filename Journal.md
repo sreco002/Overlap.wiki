@@ -7,9 +7,10 @@ Crit sessions
 show my IReye video and the picture with the hacked on a stick
 
 ### Level ZERO of Eye contact project
-TWO HUMANS sitting and facing each other 
-the DISTANCE between them is represented by a table
-and the computer checking if their gaze and head are straight, which I will assume would be in 90 % of the situations 
+* TWO HUMANS sitting and facing each other , two chairs wearing _eye contact_ devices
+* the DISTANCE between them is a constant determined at the launch of the program (via a GUI) / two chairs with a table
+
+* the COMPUTER is checking if their gaze and head are straight, which I will assume would be in 90 % of the situations 
 
 HARDWARE 
 have to check https://webgazer.cs.brown.edu/
