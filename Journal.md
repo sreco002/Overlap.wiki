@@ -6,13 +6,15 @@ gave me another reference : Emmnuel Levinas a french philosopher and a book Tota
 will check and put it in the documentation and research
 
 Crit sessions
-show my IReye video and the picture with the hacked on a stick
+show my IR eye video and the picture with the hacked on a stick
+no need for Calibration if the settings provide enough depth to allow interesting shadows or projections casting
 
 ### Level ZERO of Eye contact project
 * TWO HUMANS sitting and facing each other , two chairs wearing _eye contact_ devices
 * the DISTANCE between them is a constant determined at the launch of the program (via a GUI) / two chairs with a table
 
-* the COMPUTER is checking if their gaze and head are straight, which I will assume would be in 90 % of the situations 
+* the COMPUTER check GAZE and HEAD positions , to send animations via projector and maybe sounds (LEVEL 1);
+
 
 HARDWARE / TODO
 finalize version with PS3 cam
