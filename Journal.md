@@ -1,3 +1,20 @@
+**5th July**
+have been a part of an experience by a design curating student about Encounter ;)
+gave me another reference : Emmnuel Levinas a french philosopher and a book Totality and Infinity
+will check and put it in the documentation and research
+
+Crit sessions
+show my IReye video and the picture with the hacked on a stick
+
+### Level ZERO of Eye contact project
+TWO HUMANS sitting and facing each other 
+the DISTANCE between them is represented by a table
+and the computer checking if their gaze and head are straight, which I will assume would be in 90 % of the situations 
+
+HARDWARE 
+have to check https://webgazer.cs.brown.edu/
+
+
 ** 3rd july
 tip about the eyewriter project of Zach Lieberman
 very old code , still very helpful to have it to reverse engineering 
