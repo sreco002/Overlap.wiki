@@ -1,5 +1,7 @@
 **5th July**
+
 have been a part of an experience by a design curating student about Encounter ;)
+ideas about the settings and sounds
 gave me another reference : Emmnuel Levinas a french philosopher and a book Totality and Infinity
 will check and put it in the documentation and research
 
@@ -12,8 +14,12 @@ show my IReye video and the picture with the hacked on a stick
 
 * the COMPUTER is checking if their gaze and head are straight, which I will assume would be in 90 % of the situations 
 
-HARDWARE 
-have to check https://webgazer.cs.brown.edu/
+HARDWARE / TODO
+finalize version with PS3 cam
+try a version with wifi cam
+
+SOFTWARE / TODO
+check https://webgazer.cs.brown.edu/
 
 
 ** 3rd july
