@@ -2,7 +2,7 @@
 
 have been a part of an experience by a design curating student about Encounter ;)
 ideas about the settings and sounds
-gave me another reference : Emmnuel Levinas a french philosopher and a book Totality and Infinity
++ another critical studies reference : Emmnuel Levinas a french philosopher and a book "Totality and Infinity"
 will check and put it in the documentation and research
 
 Crit sessions
