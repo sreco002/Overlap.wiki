@@ -1,3 +1,15 @@
+
+Feature Detection
+Canny
+
+Finds edges in an image using the [Canny86] algorithm.
+
+C++: void Canny(InputArray image, OutputArray edges, double threshold1, double threshold2, int apertureSize=3, bool L2gradient=false )
+
+
+http://docs.opencv.org/2.4/modules/imgproc/doc/feature_detection.html?highlight=houghcircles#houghcircles
+
+
 AAM algorithm used with kinect with Zachary Lieberman at FaceLab by Daito Manabe
 https://www.youtube.com/watch?v=B3YL1eM9T54
 
